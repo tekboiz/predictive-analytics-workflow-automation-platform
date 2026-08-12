@@ -18,6 +18,7 @@ PROCESSED_PATH = "data/processed/"
 REPORTS_PATH = "reports/drift/"
 
 
+
 def load_data():
     """Load training and test data for drift detection"""
     filepath = os.path.join(PROCESSED_PATH, "nairobi_pm25_features.csv")
