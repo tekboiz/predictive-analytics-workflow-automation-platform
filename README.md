@@ -217,4 +217,4 @@ Production MLOps tooling applied to this pipeline — fully automated, monitored
 ![MLflow Runs](screenshots/mlflow-runs.png)
 
 ---
-*Building from Nairobi. For the environment and the world. 🇰🇪*
+*Building from Kuala Lumpur. For the environment and the world.
