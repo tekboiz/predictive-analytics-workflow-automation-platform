@@ -9,7 +9,7 @@
 
 **Production time series forecasting and anomaly detection system for Nairobi air quality monitoring.**
 
-Built by [Martin James Ng'ang'a](https://github.com/M20Jay) — MLOps Engineer | Nairobi, Kenya 🇰🇪
+Built by [David Chin](https://github.com/tekboiz) 
 
 ---
 
@@ -217,4 +217,4 @@ Production MLOps tooling applied to this pipeline — fully automated, monitored
 ![MLflow Runs](screenshots/mlflow-runs.png)
 
 ---
-*Building from Nairobi. For the environment and the world. 🇰🇪*
+*Building from Kuala Lumpur. For the environment and the world.
